@@ -1,5 +1,7 @@
 # nostr-post skill
 
+Moved to: https://github.com/autoblitzbot/agent-guides/tree/main/skills/nostr-post-skill
+
 OpenClaw / AgentSkill for publishing public Nostr kind-1 text notes through [`nak`](https://github.com/fiatjaf/nak).
 
 ## What it does
